@@ -1,19 +1,9 @@
 {
   "todos": [
     {
-      "id": "1",
-      "content": "Todo 1",
-      "isDone": true
-    },
-    {
-      "id": "3ff1",
-      "content": "123",
+      "id": "8e63",
+      "content": "test",
       "isDone": false
-    },
-    {
-      "id": "73da",
-      "content": "123",
-      "isDone": true
     }
   ]
 }
